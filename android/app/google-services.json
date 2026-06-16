@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "674102907288",
+    "project_id": "fir-push-notification-ae566",
+    "storage_bucket": "fir-push-notification-ae566.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674102907288:android:b5d2340c1e511e772d5bed",
+        "android_client_info": {
+          "package_name": "com.example.firebase_push_notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfxwoLpbYgxFmX1YjJq7iEx9wwkKSvcVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674102907288:android:8c5f18c52e4bb7742d5bed",
+        "android_client_info": {
+          "package_name": "com.example.offlinesyncapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfxwoLpbYgxFmX1YjJq7iEx9wwkKSvcVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
